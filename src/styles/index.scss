@@ -1,0 +1,31 @@
+body {
+  font-family: "Inter", system-ui, sans-serif;
+  background-color: #f9f9fb;
+  color: #222;
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  color: #0077ff;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: #0077ff;
+  color: #fff;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: background 0.2s ease;
+}
+
+button:hover {
+  background: #005fe0;
+}
